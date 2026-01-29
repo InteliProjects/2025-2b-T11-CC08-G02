@@ -1,0 +1,18 @@
+// Programa 2: Soma de Progressão Aritmética
+
+numero a1 = ler()
+numero r = ler()
+numero n = ler()
+
+// Erro: Falta o operador de atribuição
+numero soma  0
+numero termo_atual = a1
+
+para i de 1 n {
+    // Erro: Falta o ate do laço para
+    soma = soma + termo_atual
+    termo_atual = termo_atual + r
+// Erro: Falta o } para fechar o bloco do para
+
+mostrar("A soma da PA é:")
+mostrar(soma)

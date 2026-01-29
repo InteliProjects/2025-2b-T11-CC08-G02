@@ -1,0 +1,10 @@
+[2025-10-29T17:21:19.857328] Arquivo: testes/pseudocodigos/exemplo1.phy | Status: SUCESSO | Detalhes: 31 tokens gerados.
+[2025-10-29T17:21:46.730341] Arquivo: testes/pseudocodigos/exemplo2.phy | Status: SUCESSO | Detalhes: 37 tokens gerados.
+[2025-10-29T17:21:50.245434] Arquivo: testes/pseudocodigos/exemplo3.phy | Status: SUCESSO | Detalhes: 28 tokens gerados.
+[2025-10-29T17:21:57.378378] Arquivo: testes/pseudocodigos/exemplo4.phy | Status: ERRO LÉXICO | Detalhes: Caractere não reconhecido '&' na linha 8
+[2025-10-29T17:22:01.735074] Arquivo: testes/pseudocodigos/exemplo5.phy | Status: ERRO LÉXICO | Detalhes: String não terminada na linha 7
+[2025-10-29T17:22:04.758220] Arquivo: testes/pseudocodigos/exemplo6.phy | Status: ERRO LÉXICO | Detalhes: Número malformado na linha 6
+[2025-11-25T15:50:50.139659] Arquivo: .\demo.phy | Status: SUCESSO | Detalhes: 64 tokens gerados.
+[2025-11-26T15:56:43.999397] Arquivo: .\demo.phy | Status: ERRO LÉXICO | Detalhes: Caractere não reconhecido '!' na linha 5
+[2025-11-26T15:58:13.738930] Arquivo: .\demo.phy | Status: ERRO LÉXICO | Detalhes: Caractere não reconhecido '!' na linha 5
+[2025-11-26T15:59:59.289237] Arquivo: .\demo.phy | Status: SUCESSO | Detalhes: 65 tokens gerados.

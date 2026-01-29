@@ -1,0 +1,30 @@
+// Programa 3: Verificar se número contém um dígito
+
+numero x = ler()
+// Erro: Parênteses não fechados corretamente
+numero y = ler()
+
+se y < 0 ou y > 9 {
+    mostrar("O dígito y deve estar entre 0 e 9")
+}
+senao {
+    // Erro: Tipo 'booleano' não existe, deveria ser 'logico'
+    booleano encontrado = falso
+    
+    // Erro: Falta a condição após 'enquanto'
+    enquanto  {
+        // Erro: Parênteses não fechados corretamente
+        numero digito_atual = x - ((x / 10) * 10
+        se digito_atual == y {
+            encontrado = verdadeiro
+        }
+        x = x / 10
+    }
+    
+    se encontrado == verdadeiro {
+        mostrar("O número CONTÉM o dígito")
+    }
+    senao {
+        mostrar("O número NÃO CONTÉM o dígito")
+    }
+}

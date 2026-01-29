@@ -1,0 +1,264 @@
+
+====================================================================================================
+TABELA DE SÍMBOLOS - .\testes\testes_validos\teste1.phy
+Data/Hora: 2025-12-05T10:29:20.208907
+====================================================================================================
+TABELA DE SÍMBOLOS
+====================================================================================================
+
+Valor                | Tipo do Token   | Categoria  | Tipo       | Usada  | Qtd Parâmetros 
+----------------------------------------------------------------------------------------------------
+Exercício de Preensão com Bolinha de Borracha | TEXTO           | literal    | texto      | Sim    | -              
+nome_atividade       | ID              | var        | texto      | Sim    | -              
+Mateus               | TEXTO           | literal    | texto      | Sim    | -              
+paciente             | ID              | var        | texto      | Sim    | -              
+0                    | NUM             | literal    | numero     | Sim    | -              
+repeticoes           | ID              | var        | numero     | Não    | -              
+60                   | NUM             | literal    | numero     | Sim    | -              
+iniciar_rotina       | FUNC            | func       | -          | Sim    | 2              
+Iniciando atividade... | TEXTO           | literal    | texto      | Sim    | -              
+mostrar              | FUNC            | func       | -          | Sim    | 1              
+1                    | NUM             | literal    | numero     | Sim    | -              
+3                    | NUM             | literal    | numero     | Sim    | -              
+i                    | ID              | var        | numero     | Sim    | -              
+Repetição            | TEXTO           | literal    | texto      | Sim    | -              
+Agarre a bolinha de borracha com força | TEXTO           | literal    | texto      | Sim    | -              
+pressao              | TEXTO           | literal    | texto      | Sim    | -              
+ler_sensor           | FUNC            | func       | numero     | Sim    | 1              
+forca                | ID              | var        | numero     | Sim    | -              
+grip_power           | TEXTO           | literal    | texto      | Sim    | -              
+registrar_dado       | FUNC            | func       | -          | Sim    | 2              
+Mantenha a preensão por 10 segundos | TEXTO           | literal    | texto      | Sim    | -              
+10                   | NUM             | literal    | numero     | Sim    | -              
+t                    | ID              | var        | numero     | Sim    | -              
+Tempo:               | TEXTO           | literal    | texto      | Sim    | -              
+s                    | TEXTO           | literal    | texto      | Sim    | -              
+esperar              | FUNC            | func       | -          | Sim    | 1              
+Solte a bolinha de borracha | TEXTO           | literal    | texto      | Sim    | -              
+2                    | NUM             | literal    | numero     | Sim    | -              
+Segure a bolinha usando a técnica de preensão triplo com três dedos | TEXTO           | literal    | texto      | Sim    | -              
+grip_tripod          | TEXTO           | literal    | texto      | Sim    | -              
+Mantenha a preensão triplo por 5 segundos | TEXTO           | literal    | texto      | Sim    | -              
+5                    | NUM             | literal    | numero     | Sim    | -              
+gerar_relatorio      | FUNC            | func       | -          | Sim    | 1              
+====================================================================================================
+====================================================================================================
+
+
+====================================================================================================
+TABELA DE SÍMBOLOS - .\testes\testes_validos\teste2.phy
+Data/Hora: 2025-12-05T10:29:25.678215
+====================================================================================================
+TABELA DE SÍMBOLOS
+====================================================================================================
+
+Valor                | Tipo do Token   | Categoria  | Tipo       | Usada  | Qtd Parâmetros 
+----------------------------------------------------------------------------------------------------
+Exercício de Mobilidade de Dedos | TEXTO           | literal    | texto      | Sim    | -              
+nome_atividade       | ID              | var        | texto      | Sim    | -              
+Maria Silva          | TEXTO           | literal    | texto      | Sim    | -              
+paciente             | ID              | var        | texto      | Sim    | -              
+0                    | NUM             | literal    | numero     | Sim    | -              
+repeticoes           | ID              | var        | numero     | Não    | -              
+60                   | NUM             | literal    | numero     | Sim    | -              
+iniciar_rotina       | FUNC            | func       | -          | Sim    | 2              
+Iniciando atividade de mobilidade de dedos... | TEXTO           | literal    | texto      | Sim    | -              
+mostrar              | FUNC            | func       | -          | Sim    | 1              
+1                    | NUM             | literal    | numero     | Sim    | -              
+3                    | NUM             | literal    | numero     | Sim    | -              
+i                    | ID              | var        | numero     | Sim    | -              
+Repetição            | TEXTO           | literal    | texto      | Sim    | -              
+Realizar agarre: tripé | TEXTO           | literal    | texto      | Sim    | -              
+pressao              | TEXTO           | literal    | texto      | Sim    | -              
+ler_sensor           | FUNC            | func       | numero     | Sim    | 1              
+forca_tripode        | ID              | var        | numero     | Sim    | -              
+grip_tripode         | TEXTO           | literal    | texto      | Sim    | -              
+registrar_dado       | FUNC            | func       | -          | Sim    | 2              
+Mantenha a preensão por 10 segundos. | TEXTO           | literal    | texto      | Sim    | -              
+10                   | NUM             | literal    | numero     | Sim    | -              
+t                    | ID              | var        | numero     | Sim    | -              
+Tempo:               | TEXTO           | literal    | texto      | Sim    | -              
+s                    | TEXTO           | literal    | texto      | Sim    | -              
+esperar              | FUNC            | func       | -          | Sim    | 1              
+Solte o objeto suavemente. | TEXTO           | literal    | texto      | Sim    | -              
+2                    | NUM             | literal    | numero     | Sim    | -              
+Realizar agarre: polpa | TEXTO           | literal    | texto      | Sim    | -              
+forca_polpa          | ID              | var        | numero     | Sim    | -              
+grip_polpa           | TEXTO           | literal    | texto      | Sim    | -              
+Solte a bola lentamente. | TEXTO           | literal    | texto      | Sim    | -              
+gerar_relatorio      | FUNC            | func       | -          | Sim    | 1              
+====================================================================================================
+====================================================================================================
+
+
+====================================================================================================
+TABELA DE SÍMBOLOS - .\testes\testes_validos\teste3.phy
+Data/Hora: 2025-12-05T10:35:31.765529
+====================================================================================================
+TABELA DE SÍMBOLOS
+====================================================================================================
+
+Valor                | Tipo do Token   | Categoria  | Tipo       | Usada  | Qtd Parâmetros 
+----------------------------------------------------------------------------------------------------
+Exercício de Preensão com Bolinha | TEXTO           | literal    | texto      | Sim    | -              
+nome_atividade       | ID              | var        | texto      | Sim    | -              
+paciente_joao        | TEXTO           | literal    | texto      | Sim    | -              
+paciente             | ID              | var        | texto      | Sim    | -              
+0                    | NUM             | literal    | numero     | Sim    | -              
+repeticoes           | ID              | var        | numero     | Não    | -              
+60                   | NUM             | literal    | numero     | Sim    | -              
+iniciar_rotina       | FUNC            | func       | -          | Sim    | 2              
+Iniciando atividade... | TEXTO           | literal    | texto      | Sim    | -              
+mostrar              | FUNC            | func       | -          | Sim    | 1              
+1                    | NUM             | literal    | numero     | Sim    | -              
+3                    | NUM             | literal    | numero     | Sim    | -              
+i                    | ID              | var        | numero     | Sim    | -              
+Repetição            | TEXTO           | literal    | texto      | Sim    | -              
+Aperte a bolinha com toda a força da mão. | TEXTO           | literal    | texto      | Sim    | -              
+pressao              | TEXTO           | literal    | texto      | Sim    | -              
+ler_sensor           | FUNC            | func       | numero     | Sim    | 1              
+forca                | ID              | var        | numero     | Sim    | -              
+preensao_forca       | TEXTO           | literal    | texto      | Sim    | -              
+registrar_dado       | FUNC            | func       | -          | Sim    | 2              
+Mantenha a pressão por 10 segundos. | TEXTO           | literal    | texto      | Sim    | -              
+10                   | NUM             | literal    | numero     | Sim    | -              
+t                    | ID              | var        | numero     | Sim    | -              
+Tempo:               | TEXTO           | literal    | texto      | Sim    | -              
+s                    | TEXTO           | literal    | texto      | Sim    | -              
+esperar              | FUNC            | func       | -          | Sim    | 1              
+Solte a bolinha completamente. | TEXTO           | literal    | texto      | Sim    | -              
+2                    | NUM             | literal    | numero     | Sim    | -              
+Segure a bolinha entre os dedos polegar, indicador e médio. | TEXTO           | literal    | texto      | Sim    | -              
+preensao_tripod      | TEXTO           | literal    | texto      | Sim    | -              
+Mantenha a posição por 8 segundos. | TEXTO           | literal    | texto      | Sim    | -              
+8                    | NUM             | literal    | numero     | Sim    | -              
+Solte a bolinha.     | TEXTO           | literal    | texto      | Sim    | -              
+gerar_relatorio      | FUNC            | func       | -          | Sim    | 1              
+====================================================================================================
+====================================================================================================
+
+
+====================================================================================================
+TABELA DE SÍMBOLOS - .\testes\testes_validos\teste4.phy
+Data/Hora: 2025-12-05T10:37:05.664338
+====================================================================================================
+TABELA DE SÍMBOLOS
+====================================================================================================
+
+Valor                | Tipo do Token   | Categoria  | Tipo       | Usada  | Qtd Parâmetros 
+----------------------------------------------------------------------------------------------------
+Exercício de Preensão com Bolinha de Borracha | TEXTO           | literal    | texto      | Sim    | -              
+nome_atividade       | ID              | var        | texto      | Sim    | -              
+Mateus               | TEXTO           | literal    | texto      | Sim    | -              
+paciente             | ID              | var        | texto      | Sim    | -              
+0                    | NUM             | literal    | numero     | Sim    | -              
+repeticoes           | ID              | var        | numero     | Não    | -              
+60                   | NUM             | literal    | numero     | Sim    | -              
+iniciar_rotina       | FUNC            | func       | -          | Sim    | 2              
+Iniciando atividade... | TEXTO           | literal    | texto      | Sim    | -              
+mostrar              | FUNC            | func       | -          | Sim    | 1              
+1                    | NUM             | literal    | numero     | Sim    | -              
+3                    | NUM             | literal    | numero     | Sim    | -              
+i                    | ID              | var        | numero     | Sim    | -              
+Repetição            | TEXTO           | literal    | texto      | Sim    | -              
+Agarre a bolinha de borracha com toda a mão. | TEXTO           | literal    | texto      | Sim    | -              
+pressao              | TEXTO           | literal    | texto      | Sim    | -              
+ler_sensor           | FUNC            | func       | numero     | Sim    | 1              
+forca                | ID              | var        | numero     | Sim    | -              
+preensao_forca       | TEXTO           | literal    | texto      | Sim    | -              
+registrar_dado       | FUNC            | func       | -          | Sim    | 2              
+Mantenha a preensão por 10 segundos. | TEXTO           | literal    | texto      | Sim    | -              
+10                   | NUM             | literal    | numero     | Sim    | -              
+t                    | ID              | var        | numero     | Sim    | -              
+Tempo:               | TEXTO           | literal    | texto      | Sim    | -              
+s                    | TEXTO           | literal    | texto      | Sim    | -              
+esperar              | FUNC            | func       | -          | Sim    | 1              
+Solte a bolinha de borracha. | TEXTO           | literal    | texto      | Sim    | -              
+2                    | NUM             | literal    | numero     | Sim    | -              
+Agarre a bolinha usando a ponta dos dedos. | TEXTO           | literal    | texto      | Sim    | -              
+preensao_polpa       | TEXTO           | literal    | texto      | Sim    | -              
+Mantenha a preensão por 8 segundos. | TEXTO           | literal    | texto      | Sim    | -              
+8                    | NUM             | literal    | numero     | Sim    | -              
+gerar_relatorio      | FUNC            | func       | -          | Sim    | 1              
+====================================================================================================
+====================================================================================================
+
+
+====================================================================================================
+TABELA DE SÍMBOLOS - .\testes\testes_invalidados\teste6.phy
+Data/Hora: 2025-12-05T10:47:31.808039
+====================================================================================================
+TABELA DE SÍMBOLOS
+====================================================================================================
+
+Valor                | Tipo do Token   | Categoria  | Tipo       | Usada  | Qtd Parâmetros 
+----------------------------------------------------------------------------------------------------
+Exercício de Mobilidade | TEXTO           | literal    | texto      | Sim    | -              
+nome_atividade       | ID              | var        | texto      | Sim    | -              
+João                 | TEXTO           | literal    | texto      | Sim    | -              
+paciente             | ID              | var        | texto      | Sim    | -              
+60                   | NUM             | literal    | numero     | Sim    | -              
+iniciar_rotina       | FUNC            | func       | -          | Sim    | 2              
+1                    | NUM             | literal    | numero     | Sim    | -              
+3                    | NUM             | literal    | numero     | Sim    | -              
+i                    | ID              | var        | numero     | Sim    | -              
+Repetição            | TEXTO           | literal    | texto      | Sim    | -              
+mostrar              | FUNC            | func       | -          | Sim    | 1              
+pressao              | TEXTO           | literal    | texto      | Sim    | -              
+ler_sensor           | FUNC            | func       | numero     | Sim    | 1              
+forca_tripode        | ID              | var        | numero     | Sim    | -              
+grip_tripode         | TEXTO           | literal    | texto      | Sim    | -              
+registrar_dado       | FUNC            | func       | -          | Sim    | 2              
+2                    | NUM             | literal    | numero     | Sim    | -              
+esperar              | FUNC            | func       | -          | Sim    | 1              
+Força final:         | TEXTO           | literal    | texto      | Sim    | -              
+gerar_relatorio      | FUNC            | func       | -          | Sim    | 1              
+====================================================================================================
+====================================================================================================
+
+
+====================================================================================================
+TABELA DE SÍMBOLOS - testes/testes_validos/teste1.phy
+Data/Hora: 2025-12-09T14:48:29.580800
+====================================================================================================
+TABELA DE SÍMBOLOS
+====================================================================================================
+
+Valor                | Tipo do Token   | Categoria  | Tipo       | Usada  | Qtd Parâmetros 
+----------------------------------------------------------------------------------------------------
+Exercício de Preensão com Bolinha de Borracha | TEXTO           | literal    | texto      | Sim    | -              
+nome_atividade       | ID              | var        | texto      | Sim    | -              
+Mateus               | TEXTO           | literal    | texto      | Sim    | -              
+paciente             | ID              | var        | texto      | Sim    | -              
+0                    | NUM             | literal    | numero     | Sim    | -              
+repeticoes           | ID              | var        | numero     | Não    | -              
+60                   | NUM             | literal    | numero     | Sim    | -              
+iniciar_rotina       | FUNC            | func       | -          | Sim    | 2              
+Iniciando atividade... | TEXTO           | literal    | texto      | Sim    | -              
+mostrar              | FUNC            | func       | -          | Sim    | 1              
+1                    | NUM             | literal    | numero     | Sim    | -              
+3                    | NUM             | literal    | numero     | Sim    | -              
+i                    | ID              | var        | numero     | Sim    | -              
+Repetição            | TEXTO           | literal    | texto      | Sim    | -              
+Agarre a bolinha de borracha com força | TEXTO           | literal    | texto      | Sim    | -              
+pressao              | TEXTO           | literal    | texto      | Sim    | -              
+ler_sensor           | FUNC            | func       | numero     | Sim    | 1              
+forca                | ID              | var        | numero     | Sim    | -              
+grip_power           | TEXTO           | literal    | texto      | Sim    | -              
+registrar_dado       | FUNC            | func       | -          | Sim    | 2              
+Mantenha a preensão por 10 segundos | TEXTO           | literal    | texto      | Sim    | -              
+10                   | NUM             | literal    | numero     | Sim    | -              
+t                    | ID              | var        | numero     | Sim    | -              
+Tempo:               | TEXTO           | literal    | texto      | Sim    | -              
+s                    | TEXTO           | literal    | texto      | Sim    | -              
+esperar              | FUNC            | func       | -          | Sim    | 1              
+Solte a bolinha de borracha | TEXTO           | literal    | texto      | Sim    | -              
+2                    | NUM             | literal    | numero     | Sim    | -              
+Segure a bolinha usando a técnica de preensão triplo com três dedos | TEXTO           | literal    | texto      | Sim    | -              
+grip_tripod          | TEXTO           | literal    | texto      | Sim    | -              
+Mantenha a preensão triplo por 5 segundos | TEXTO           | literal    | texto      | Sim    | -              
+5                    | NUM             | literal    | numero     | Sim    | -              
+gerar_relatorio      | FUNC            | func       | -          | Sim    | 1              
+====================================================================================================
+====================================================================================================
+

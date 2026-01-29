@@ -1,0 +1,102 @@
+// Programa Completo: Terapia com Luva Sensorial
+// Dispositivo: Luva com sensores de pressão e flexão
+// Objetivo: Treinar preensão e mobilidade de dedos
+// aplicacoes/exemplo1_luva_sensorial.phy
+// Configuração da sessão
+texto nome_atividade = "Exercício de Preensão com Luva Sensorial"
+texto paciente = "Ana Maria Santos"
+numero duracao_sessao = 120
+numero repeticoes_alvo = 5
+
+// Iniciar rotina de terapia
+iniciar_rotina(nome_atividade, duracao_sessao)
+mostrar("=== EXERCÍCIO COM LUVA SENSORIAL ===")
+mostrar("Paciente: " + paciente)
+mostrar("Duração: " + duracao_sessao + " segundos")
+
+// Variáveis de controle
+numero contador_repeticoes = 0
+lista forcas_registradas = []
+
+// Loop principal de exercícios
+para i de 1 ate repeticoes_alvo {
+    contador_repeticoes = contador_repeticoes + 1
+    mostrar("")
+    mostrar("--- Repetição " + contador_repeticoes + " de " + repeticoes_alvo + " ---")
+    
+    // Exercício 1: Preensão de força (palmar completa)
+    mostrar(">> Passo 1: Feche a mão com força máxima")
+    mostrar("Aperte todos os dedos contra a palma")
+    esperar(1)
+    
+    numero forca_palmar = ler_sensor("pressao")
+    adicionar(forcas_registradas, forca_palmar)
+    registrar_dado("preensao_palmar", forca_palmar)
+    mostrar("Força detectada: " + forca_palmar + " unidades")
+    
+    // Manter preensão
+    mostrar("Mantenha a preensão por 8 segundos...")
+    para t de 1 ate 8 {
+        numero leitura_continua = ler_sensor("pressao")
+        mostrar("Tempo: " + t + "s - Força: " + leitura_continua)
+        esperar(1)
+    }
+    
+    // Relaxamento
+    mostrar(">> Relaxe a mão completamente")
+    esperar(3)
+    
+    // Exercício 2: Preensão tripé (polegar + indicador + médio)
+    mostrar(">> Passo 2: Preensão tripé")
+    mostrar("Use polegar, indicador e médio para segurar")
+    esperar(1)
+    
+    numero forca_tripe = ler_sensor("pressao")
+    adicionar(forcas_registradas, forca_tripe)
+    registrar_dado("preensao_tripe", forca_tripe)
+    mostrar("Força tripé: " + forca_tripe + " unidades")
+    
+    // Manter preensão tripé
+    mostrar("Mantenha por 6 segundos...")
+    para t de 1 ate 6 {
+        mostrar("Tempo: " + t + "s")
+        esperar(1)
+    }
+    
+    // Relaxamento
+    mostrar(">> Relaxe completamente")
+    esperar(3)
+    
+    // Exercício 3: Preensão lateral (chave)
+    mostrar(">> Passo 3: Preensão lateral (chave)")
+    mostrar("Polegar contra lateral do indicador")
+    esperar(1)
+    
+    numero forca_lateral = ler_sensor("pressao")
+    adicionar(forcas_registradas, forca_lateral)
+    registrar_dado("preensao_lateral", forca_lateral)
+    mostrar("Força lateral: " + forca_lateral + " unidades")
+    
+    // Manter preensão lateral
+    mostrar("Mantenha por 5 segundos...")
+    para t de 1 ate 5 {
+        mostrar("Tempo: " + t + "s")
+        esperar(1)
+    }
+    
+    mostrar(">> Relaxe e descanse por 5 segundos")
+    esperar(5)
+}
+
+// Análise final e relatório
+mostrar("")
+mostrar("=== SESSÃO CONCLUÍDA ===")
+mostrar("Total de repetições: " + contador_repeticoes)
+
+numero total_leituras = tamanho(forcas_registradas)
+mostrar("Total de leituras: " + total_leituras)
+
+// Gerar relatório completo
+gerar_relatorio(paciente)
+mostrar("Relatório gerado com sucesso!")
+mostrar("Sessão finalizada. Parabéns " + paciente + "!")

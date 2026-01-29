@@ -1,0 +1,14 @@
+// Erro: Redeclaração de variável com tipo explícito
+
+numero repeticoes = 0
+texto nome_atividade = "Exercício de Mobilidade"
+numero repeticoes = 5  // ERRO: repeticoes já foi declarada na linha 3
+
+iniciar_rotina(nome_atividade, 60)
+
+para i de 1 ate repeticoes {
+    mostrar("Repetição " + i)
+    forca_tripode = ler_sensor("pressao")
+    registrar_dado("grip_tripode", forca_tripode)
+    esperar(2)
+}

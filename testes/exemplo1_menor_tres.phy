@@ -1,0 +1,24 @@
+// Programa 1: Encontrar o menor entre três valores
+
+numero a = ler()
+
+numero b = ler()
+
+numero c = ler()
+
+menor = 0
+
+se a < b e a < c {
+    menor = a
+}
+
+senao {
+    se b < c {
+        menor = b
+    }
+    senao {
+        menor = c
+    }
+}
+
+mostrar(menor)

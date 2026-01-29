@@ -1,0 +1,88 @@
+# Dados Simulados - Copo Inteligente
+# Formato: timestamp, fase, pressao_cilindrica, inclinacao_graus
+# Valores de pressão: 0-100 (unidades arbitrárias)
+# Valores de inclinação: 0-90 graus
+# sensores/copo.txt
+# Sessão: Carlos Eduardo Lima
+# Data: 17/12/2025
+# Duração: 90 segundos
+
+# Tentativa 1
+# Fase 1: Pegar o copo
+0.0, pegada, 42.5, 0.0
+1.0, pegada, 43.2, 0.0
+
+# Fase 2: Levantar
+3.0, levantando, 45.1, 15.2
+4.0, levantando, 46.3, 30.5
+5.0, levantando, 47.2, 45.8
+6.0, levantando, 46.8, 60.1
+7.0, levantando, 45.9, 75.3
+
+# Fase 3: Manter elevado
+9.0, mantendo, 44.2, 80.0
+10.0, mantendo, 44.5, 80.0
+11.0, mantendo, 44.8, 80.0
+12.0, mantendo, 44.3, 80.0
+13.0, mantendo, 44.1, 80.0
+14.0, mantendo, 43.9, 80.0
+15.0, mantendo, 44.2, 80.0
+16.0, mantendo, 44.4, 80.0
+
+# Fase 4: Baixar
+18.0, baixando, 43.5, 65.2
+19.0, baixando, 42.8, 50.1
+20.0, baixando, 42.1, 35.5
+21.0, baixando, 41.5, 20.2
+22.0, baixando, 40.8, 5.0
+
+# Fase 5: Soltar
+24.0, soltando, 15.2, 0.0
+25.0, soltando, 0.0, 0.0
+
+# Tentativa 2
+# Fase 1: Pegar o copo
+35.0, pegada, 44.8, 0.0
+36.0, pegada, 45.5, 0.0
+
+# Fase 2: Levantar
+38.0, levantando, 47.2, 18.5
+39.0, levantando, 48.1, 35.2
+40.0, levantando, 48.9, 52.1
+41.0, levantando, 48.5, 68.5
+42.0, levantando, 47.8, 82.0
+
+# Fase 3: Manter elevado (melhor controle)
+44.0, mantendo, 46.8, 82.0
+45.0, mantendo, 47.1, 82.0
+46.0, mantendo, 47.3, 82.0
+47.0, mantendo, 47.0, 82.0
+48.0, mantendo, 46.9, 82.0
+49.0, mantendo, 47.2, 82.0
+50.0, mantendo, 47.1, 82.0
+51.0, mantendo, 46.8, 82.0
+
+# Tentativa 3 (melhor desempenho)
+65.0, pegada, 46.2, 0.0
+66.0, pegada, 47.1, 0.0
+
+68.0, levantando, 48.5, 20.0
+69.0, levantando, 49.2, 40.0
+70.0, levantando, 49.8, 60.0
+71.0, levantando, 49.5, 80.0
+72.0, levantando, 49.1, 85.0
+
+74.0, mantendo, 48.2, 85.0
+75.0, mantendo, 48.5, 85.0
+76.0, mantendo, 48.7, 85.0
+77.0, mantendo, 48.4, 85.0
+78.0, mantendo, 48.3, 85.0
+79.0, mantendo, 48.6, 85.0
+80.0, mantendo, 48.5, 85.0
+81.0, mantendo, 48.2, 85.0
+
+# Análise:
+# - Progressão clara entre tentativas: +10.5% de pressão
+# - Controle de inclinação melhorou: +6.2%
+# - Tempo de manutenção: estável em 8s
+# - Nenhum evento de queda ou perda de controle

@@ -1,0 +1,152 @@
+// Programa Completo: Terapia com Botão Terapêutico
+// Dispositivo: Botão com sensor de pressão digital
+// Objetivo: Fortalecer dedos individuais e coordenação
+// aplicacoes/exemplo3_botao_terapeutico.phy
+// Configuração
+texto nome_exercicio = "Fortalecimento de Dedos com Botão"
+texto paciente = "Maria Fernanda Costa"
+numero duracao = 60
+numero ciclos = 4
+
+// Inicialização
+iniciar_rotina(nome_exercicio, duracao)
+mostrar("=== EXERCÍCIO COM BOTÃO TERAPÊUTICO ===")
+mostrar("Paciente: " + paciente)
+mostrar("Objetivo: Fortalecer cada dedo individualmente")
+
+// Variáveis
+numero ciclo_atual = 0
+lista forcas_por_dedo = []
+texto dedos = "Polegar,Indicador,Médio,Anelar,Mínimo"
+
+// Exercícios por ciclo
+para ciclo de 1 ate ciclos {
+    ciclo_atual = ciclo
+    mostrar("")
+    mostrar("=== CICLO " + ciclo_atual + " de " + ciclos + " ===")
+    
+    // Dedo 1: Polegar
+    mostrar(">> DEDO: Polegar")
+    mostrar("Pressione o botão com o polegar")
+    esperar(1)
+    
+    numero forca_polegar = ler_sensor("pressao")
+    adicionar(forcas_por_dedo, forca_polegar)
+    registrar_dado("polegar", forca_polegar)
+    mostrar("Força polegar: " + forca_polegar)
+    
+    // Repetições rápidas
+    mostrar("Agora: 5 toques rápidos!")
+    para toque de 1 ate 5 {
+        mostrar("Toque " + toque)
+        numero leitura = ler_sensor("pressao")
+        esperar(1)
+    }
+    
+    esperar(2)
+    
+    // Dedo 2: Indicador
+    mostrar(">> DEDO: Indicador")
+    mostrar("Pressione o botão com o indicador")
+    esperar(1)
+    
+    numero forca_indicador = ler_sensor("pressao")
+    adicionar(forcas_por_dedo, forca_indicador)
+    registrar_dado("indicador", forca_indicador)
+    mostrar("Força indicador: " + forca_indicador)
+    
+    mostrar("5 toques rápidos!")
+    para toque de 1 ate 5 {
+        mostrar("Toque " + toque)
+        numero leitura = ler_sensor("pressao")
+        esperar(1)
+    }
+    
+    esperar(2)
+    
+    // Dedo 3: Médio
+    mostrar(">> DEDO: Médio")
+    mostrar("Pressione o botão com o dedo médio")
+    esperar(1)
+    
+    numero forca_medio = ler_sensor("pressao")
+    adicionar(forcas_por_dedo, forca_medio)
+    registrar_dado("medio", forca_medio)
+    mostrar("Força médio: " + forca_medio)
+    
+    mostrar("5 toques rápidos!")
+    para toque de 1 ate 5 {
+        mostrar("Toque " + toque)
+        numero leitura = ler_sensor("pressao")
+        esperar(1)
+    }
+    
+    esperar(2)
+    
+    // Dedo 4: Anelar
+    mostrar(">> DEDO: Anelar")
+    mostrar("Pressione o botão com o anelar")
+    esperar(1)
+    
+    numero forca_anelar = ler_sensor("pressao")
+    adicionar(forcas_por_dedo, forca_anelar)
+    registrar_dado("anelar", forca_anelar)
+    mostrar("Força anelar: " + forca_anelar)
+    
+    mostrar("5 toques rápidos!")
+    para toque de 1 ate 5 {
+        mostrar("Toque " + toque)
+        numero leitura = ler_sensor("pressao")
+        esperar(1)
+    }
+    
+    esperar(2)
+    
+    // Dedo 5: Mínimo
+    mostrar(">> DEDO: Mínimo")
+    mostrar("Pressione o botão com o dedo mínimo")
+    esperar(1)
+    
+    numero forca_minimo = ler_sensor("pressao")
+    adicionar(forcas_por_dedo, forca_minimo)
+    registrar_dado("minimo", forca_minimo)
+    mostrar("Força mínimo: " + forca_minimo)
+    
+    mostrar("5 toques rápidos!")
+    para toque de 1 ate 5 {
+        mostrar("Toque " + toque)
+        numero leitura = ler_sensor("pressao")
+        esperar(1)
+    }
+    
+    mostrar("✓ Ciclo " + ciclo_atual + " completo!")
+    
+    // Intervalo entre ciclos
+    se ciclo_atual < ciclos {
+        mostrar("Descanse por 8 segundos...")
+        para pausa de 1 ate 8 {
+            mostrar("..." + pausa + "s")
+            esperar(1)
+        }
+    }
+}
+
+// Relatório final
+mostrar("")
+mostrar("=== EXERCÍCIO CONCLUÍDO ===")
+mostrar("Ciclos completados: " + ciclo_atual)
+
+numero total_forcas = tamanho(forcas_por_dedo)
+mostrar("Medições registradas: " + total_forcas)
+
+// Análise por dedo (5 dedos × 4 ciclos = 20 medições)
+numero medicoes_esperadas = ciclos * 5
+se total_forcas == medicoes_esperadas {
+    mostrar("✓ Todas as medições foram realizadas!")
+} senao {
+    mostrar("⚠ Algumas medições podem estar faltando")
+}
+
+gerar_relatorio(paciente)
+mostrar("Relatório salvo com sucesso!")
+mostrar("Parabéns pelo esforço, " + paciente + "!")

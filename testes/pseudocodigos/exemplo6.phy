@@ -1,0 +1,13 @@
+// Erro: Número malformado.
+
+texto protocolo = "Protocolo de Avaliação Motora"
+mostrar(protocolo)
+
+numero versao_protocolo = 1.2.3 // Erro: Número com múltiplos pontos
+
+// O laço 'para' em si está correto, mas o erro léxico acima impedirá a análise 
+// de continuar.
+para passo de 1 ate 3 {
+    mostrar("Executando passo:")
+    mostrar(passo)
+}

@@ -1,0 +1,17 @@
+[2025-12-05T10:29:20.209906] Arquivo: .\testes\testes_validos\teste1.phy | Status: SUCESSO | Detalhes: 33 símbolos na tabela.
+[2025-12-05T10:29:25.679216] Arquivo: .\testes\testes_validos\teste2.phy | Status: SUCESSO | Detalhes: 33 símbolos na tabela.
+[2025-12-05T10:35:31.767529] Arquivo: .\testes\testes_validos\teste3.phy | Status: SUCESSO | Detalhes: 34 símbolos na tabela.
+[2025-12-05T10:37:05.665339] Arquivo: .\testes\testes_validos\teste4.phy | Status: SUCESSO | Detalhes: 33 símbolos na tabela.
+[2025-12-05T10:39:51.357596] Arquivo: .\testes\testes_invalidados\teste1.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 7: variável 'paciente_nome' não foi declarada
+[2025-12-05T10:42:01.502682] Arquivo: .\testes\testes_invalidados\teste2.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 5: variável 'repeticoes' já declarada na linha 3
+[2025-12-05T10:43:12.093933] Arquivo: .\testes\testes_invalidados\teste3.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 4: Esperado OPERADOR_ATRIBUICAO, encontrado TIPO_NUMERO
+[2025-12-05T10:43:58.521079] Arquivo: .\testes\testes_invalidados\teste3.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 4: Esperado OPERADOR_ATRIBUICAO, encontrado TIPO_NUMERO
+[2025-12-05T10:46:23.927031] Arquivo: .\testes\testes_invalidados\teste4.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 4: tipo incompatível: esperado 'numero', mas expressão retorna 'texto'
+[2025-12-05T10:46:48.405251] Arquivo: .\testes\testes_invalidados\teste5.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 16: divisão por zero detectada
+[2025-12-05T10:47:31.818655] Arquivo: .\testes\testes_invalidados\teste6.phy | Status: SUCESSO | Detalhes: 20 símbolos na tabela.
+[2025-12-05T10:48:43.537855] Arquivo: .\testes\testes_invalidados\teste7.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 16: operador '-' requer operandos numéricos, operando direito é 'texto'
+[2025-12-05T10:49:36.671076] Arquivo: .\testes\testes_invalidados\teste8.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 16: condição do 'se' deve ser lógica, mas é 'numero'
+[2025-12-09T14:48:06.409660] Arquivo: testes/testes_invalidados/teste3.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 9: variável 'paciente' pode não estar inicializada
+[2025-12-09T14:48:14.845190] Arquivo: testes/testes_invalidados/teste6.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 19: variável 'forca_tripode' não foi declarada
+[2025-12-09T14:48:29.581614] Arquivo: testes/testes_validos/teste1.phy | Status: SUCESSO | Detalhes: 33 símbolos na tabela.
+[2025-12-09T14:48:36.828325] Arquivo: testes/testes_invalidados/teste1.phy | Status: ERRO SEMÂNTICO | Detalhes: Linha 7: variável 'paciente_nome' não foi declarada

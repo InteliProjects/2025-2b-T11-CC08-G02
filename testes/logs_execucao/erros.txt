@@ -1,0 +1,20 @@
+--- Análise com ERRO: testes/pseudocodigos/exemplo4.phy (2025-10-29T17:21:57.378347) ---
+Erro: Caractere não reconhecido '&' na linha 8
+================================================================================
+
+--- Análise com ERRO: testes/pseudocodigos/exemplo5.phy (2025-10-29T17:22:01.735003) ---
+Erro: String não terminada na linha 7
+================================================================================
+
+--- Análise com ERRO: testes/pseudocodigos/exemplo6.phy (2025-10-29T17:22:04.758189) ---
+Erro: Número malformado na linha 6
+================================================================================
+
+--- Análise com ERRO: .\demo.phy (2025-11-26T15:56:43.989690) ---
+Erro: Caractere não reconhecido '!' na linha 5
+================================================================================
+
+--- Análise com ERRO: .\demo.phy (2025-11-26T15:58:13.732794) ---
+Erro: Caractere não reconhecido '!' na linha 5
+================================================================================
+

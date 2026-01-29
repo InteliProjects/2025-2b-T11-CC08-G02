@@ -1,0 +1,10 @@
+// Verifica a pontuação de um exame de paciente.
+
+numero pontuacao_corte = 75.5
+numero pontuacao_paciente = 82
+
+se (pontuacao_paciente >= pontuacao_corte e pontuacao_paciente <= 100) {
+    mostrar("Paciente atingiu a pontuação esperada.")
+} senao {
+    mostrar("Recomendar exercícios adicionais.")
+}

@@ -1,0 +1,15 @@
+export const ROUTES = {
+  HOME: '/',
+  LOGIN: '/login',
+  REGISTER: '/register',
+  PATIENTS: '/patients',
+  PATIENTS_CREATE: '/patients/create',
+  PATIENT_EDIT: (id: number) => `/patients/${id}/edit`,
+  ACTIVITIES: '/activities',
+  ACTIVITIES_CREATE: '/activities/create',
+  ACTIVITY_WAITING: (id: number) => `/activities/${id}/waiting`,
+  ACTIVITY_RESULT: (id: number) => `/activities/${id}/result`,
+  RESULTS: '/results',
+  IDE: '/ide',
+  DEVICE_DETAILS: '/devices/details',
+} as const;

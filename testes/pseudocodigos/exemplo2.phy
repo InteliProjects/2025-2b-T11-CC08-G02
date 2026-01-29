@@ -1,0 +1,14 @@
+// Simula um exercício de repetição.
+
+numero contador = 0
+numero max_repeticoes = 5
+
+mostrar("Iniciando exercício de 5 repetições.")
+
+enquanto (contador < max_repeticoes) {
+    contador = contador + 1
+    mostrar("Executando repetição numero:")
+    mostrar(contador)
+}
+
+mostrar("Exercício finalizado.")

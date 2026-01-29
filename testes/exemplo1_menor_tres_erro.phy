@@ -1,0 +1,22 @@
+// Programa 1: Encontrar o menor entre três valores
+
+numero a = ler()
+
+numero b = ler()
+
+numero c = ler()
+
+// ERRO: Falta operador 'e' entre as condições
+se a < b  a < c {
+    menor = a
+ // ERRO: Falta o }
+
+senao 
+    // ERRO: Falta abrir bloco com {
+    se b < c {
+        menor = b
+    }
+    senao {
+        menor = c
+    }
+}

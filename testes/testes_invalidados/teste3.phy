@@ -1,0 +1,21 @@
+// Erro: Variável declarada mas não inicializada
+
+texto paciente
+numero forca_inicial
+
+nome_atividade = "Exercício de Preensão"
+iniciar_rotina(nome_atividade, 60)
+
+mostrar("Paciente: " + paciente)  // ERRO: paciente não foi inicializada
+
+para i de 1 ate 3 {
+    forca = ler_sensor("pressao")
+    
+    // ERRO: forca_inicial não foi inicializada
+    diferenca = forca - forca_inicial
+    
+    registrar_dado("forca", forca)
+    esperar(2)
+}
+
+gerar_relatorio(paciente)

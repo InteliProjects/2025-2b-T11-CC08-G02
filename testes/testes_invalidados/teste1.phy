@@ -1,0 +1,16 @@
+// Erro: Variável 'paciente_nome' não foi declarada
+
+nome_atividade = "Exercício de Preensão"
+repeticoes = 0
+
+iniciar_rotina(nome_atividade, 60)
+mostrar("Paciente: " + paciente_nome)  // ERRO: paciente_nome não foi declarada
+
+para i de 1 ate 3 {
+    mostrar("Repetição " + i)
+    forca = ler_sensor("pressao")
+    registrar_dado("forca", forca)
+    esperar(2)
+}
+
+gerar_relatorio(paciente)  // ERRO: paciente não foi declarada

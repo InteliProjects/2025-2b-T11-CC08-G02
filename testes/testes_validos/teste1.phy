@@ -1,0 +1,49 @@
+// Código gerado a partir do agente da IDE
+
+// Atividade de terapia para preensão com bolinha de borracha
+nome_atividade = "Exercício de Preensão com Bolinha de Borracha"
+paciente = "Mateus"
+repeticoes = 0
+
+iniciar_rotina(nome_atividade, 60)
+mostrar("Iniciando atividade...")
+
+para i de 1 ate 3 {
+    mostrar("Repetição " + i)
+    
+    // Passo 1: Realizar preensão - Tipo: preensão de força
+    mostrar("Agarre a bolinha de borracha com força")
+    forca = ler_sensor("pressao")
+    registrar_dado("grip_power", forca)
+    
+    // Passo 2: Manter a preensão por 10 segundos
+    mostrar("Mantenha a preensão por 10 segundos")
+    para t de 1 ate 10 {
+        forca = ler_sensor("pressao")
+        mostrar("Tempo: " + t + "s")
+        esperar(1)
+    }
+    
+    // Passo 3: Soltar a bolinha de borracha
+    mostrar("Solte a bolinha de borracha")
+    esperar(2)
+    
+    // Passo 4: Realizar preensão - Tipo: preensão tripod
+    mostrar("Segure a bolinha usando a técnica de preensão triplo com três dedos")
+    forca = ler_sensor("pressao")
+    registrar_dado("grip_tripod", forca)
+    
+    // Passo 5: Manter a preensão triplo por 5 segundos
+    mostrar("Mantenha a preensão triplo por 5 segundos")
+    para t de 1 ate 5 {
+        forca = ler_sensor("pressao")
+        mostrar("Tempo: " + t + "s")
+        esperar(1)
+    }
+    
+    // Passo 6: Soltar a bolinha de borracha
+    mostrar("Solte a bolinha de borracha")
+    esperar(2)
+}
+
+gerar_relatorio(paciente)

@@ -1,0 +1,56 @@
+# Dados Simulados - Luva Sensorial
+# Formato: timestamp, tipo_preensao, forca, dedo_ativo
+# Valores de força: 0-100 (unidades arbitrárias)
+# sensores/luva.txt
+# Sessão: Ana Maria Santos
+# Data: 17/12/2025
+# Duração: 120 segundos
+
+# Repetição 1
+0.0, preensao_palmar, 75.3, todos
+1.0, preensao_palmar, 76.8, todos
+2.0, preensao_palmar, 78.1, todos
+3.0, preensao_palmar, 77.5, todos
+4.0, preensao_palmar, 76.2, todos
+5.0, preensao_palmar, 75.9, todos
+6.0, preensao_palmar, 74.8, todos
+7.0, preensao_palmar, 75.1, todos
+
+15.0, preensao_tripe, 45.2, polegar_indicador_medio
+16.0, preensao_tripe, 46.5, polegar_indicador_medio
+17.0, preensao_tripe, 47.1, polegar_indicador_medio
+18.0, preensao_tripe, 46.8, polegar_indicador_medio
+19.0, preensao_tripe, 45.9, polegar_indicador_medio
+20.0, preensao_tripe, 46.2, polegar_indicador_medio
+
+27.0, preensao_lateral, 38.7, polegar_lateral_indicador
+28.0, preensao_lateral, 39.2, polegar_lateral_indicador
+29.0, preensao_lateral, 40.1, polegar_lateral_indicador
+30.0, preensao_lateral, 39.5, polegar_lateral_indicador
+31.0, preensao_lateral, 38.8, polegar_lateral_indicador
+
+# Repetição 2
+40.0, preensao_palmar, 77.2, todos
+41.0, preensao_palmar, 78.5, todos
+42.0, preensao_palmar, 79.3, todos
+43.0, preensao_palmar, 78.9, todos
+44.0, preensao_palmar, 77.8, todos
+45.0, preensao_palmar, 78.1, todos
+46.0, preensao_palmar, 77.5, todos
+47.0, preensao_palmar, 76.9, todos
+
+55.0, preensao_tripe, 47.3, polegar_indicador_medio
+56.0, preensao_tripe, 48.1, polegar_indicador_medio
+57.0, preensao_tripe, 48.7, polegar_indicador_medio
+58.0, preensao_tripe, 47.9, polegar_indicador_medio
+59.0, preensao_tripe, 48.2, polegar_indicador_medio
+60.0, preensao_tripe, 47.6, polegar_indicador_medio
+
+# ... (Padrão se repete para repetições 3, 4, 5)
+
+# Estatísticas Finais:
+# - Total de leituras: 75
+# - Força média palmar: 77.1
+# - Força média tripé: 47.2
+# - Força média lateral: 39.4
+# - Progressão: +2.8% da repetição 1 para 5

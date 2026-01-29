@@ -1,0 +1,15 @@
+[2025-11-17T17:54:03.556065] Arquivo: .\testes\exemplo1_menor_tres.phy | Status: SUCESSO | Detalhes: AST gerada com 4 instruções.
+[2025-11-17T17:54:08.655305] Arquivo: .\testes\exemplo1_menor_tres_erro.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 10: Esperado DELIMITADOR_ABRE_BLOCO, encontrado IDENTIFICADOR
+[2025-11-17T17:54:20.842091] Arquivo: .\testes\exemplo2_pa.phy | Status: SUCESSO | Detalhes: AST gerada com 8 instruções.
+[2025-11-17T17:54:35.104524] Arquivo: .\testes\exemplo2_pa_erro.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 8: Esperado OPERADOR_ATRIBUICAO, encontrado NUMERO
+[2025-11-17T17:54:46.334565] Arquivo: .\testes\exemplo3_contem_digito.phy | Status: SUCESSO | Detalhes: AST gerada com 3 instruções.
+[2025-11-17T17:54:55.910012] Arquivo: .\testes\exemplo3_contem_digito_erro.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 12: Esperado '=' ou '(' após identificador 'booleano'
+[2025-11-25T15:51:03.129103] Arquivo: .\demo.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 1: Esperado DELIMITADOR_FECHA_COLCHETE, encontrado NUMERO
+[2025-11-26T16:00:02.767781] Arquivo: .\demo.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 5: Esperado DELIMITADOR_ABRE_BLOCO, encontrado OPERADOR_NAO
+[2025-11-26T16:03:21.703306] Arquivo: .\demo.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 5: Esperado DELIMITADOR_ABRE_BLOCO, encontrado OPERADOR_NAO
+[2025-11-26T16:06:02.808396] Arquivo: .\demo.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 9: Esperado DELIMITADOR_ABRE_BLOCO, encontrado PALAVRA_SE
+[2025-11-26T16:06:19.851822] Arquivo: .\demo.phy | Status: SUCESSO | Detalhes: AST gerada com 8 instruções.
+[2025-11-26T16:08:07.799636] Arquivo: .\demo.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 5: Esperado DELIMITADOR_ABRE_BLOCO, encontrado OPERADOR_NAO
+[2025-11-26T16:08:17.678178] Arquivo: .\demo.phy | Status: ERRO SINTÁTICO | Detalhes: Linha 5: Esperado DELIMITADOR_ABRE_BLOCO, encontrado OPERADOR_NAO
+[2025-11-26T16:08:25.338862] Arquivo: .\demo.phy | Status: SUCESSO | Detalhes: AST gerada com 8 instruções.
+[2025-11-26T16:08:36.866878] Arquivo: .\demo.phy | Status: SUCESSO | Detalhes: AST gerada com 8 instruções.

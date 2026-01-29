@@ -1,0 +1,86 @@
+# Dados Simulados - Botão Terapêutico
+# Formato: timestamp, ciclo, dedo, tipo_acao, forca
+# tipo_acao: pressao_sustentada | toque_rapido
+# Valores de força: 0-100 (unidades arbitrárias)
+# sensores/botao.txt
+# Sessão: Maria Fernanda Costa
+# Data: 17/12/2025
+# Duração: 60 segundos
+
+# Ciclo 1
+# Polegar
+0.0, 1, polegar, pressao_sustentada, 68.5
+1.0, 1, polegar, toque_rapido, 65.2
+2.0, 1, polegar, toque_rapido, 66.8
+3.0, 1, polegar, toque_rapido, 67.1
+4.0, 1, polegar, toque_rapido, 66.5
+5.0, 1, polegar, toque_rapido, 65.9
+
+# Indicador
+7.0, 1, indicador, pressao_sustentada, 52.3
+8.0, 1, indicador, toque_rapido, 50.1
+9.0, 1, indicador, toque_rapido, 51.5
+10.0, 1, indicador, toque_rapido, 52.0
+11.0, 1, indicador, toque_rapido, 51.8
+12.0, 1, indicador, toque_rapido, 50.9
+
+# Médio
+14.0, 1, medio, pressao_sustentada, 48.7
+15.0, 1, medio, toque_rapido, 46.5
+16.0, 1, medio, toque_rapido, 47.8
+17.0, 1, medio, toque_rapido, 48.2
+18.0, 1, medio, toque_rapido, 47.5
+19.0, 1, medio, toque_rapido, 46.9
+
+# Anelar
+21.0, 1, anelar, pressao_sustentada, 35.2
+22.0, 1, anelar, toque_rapido, 33.8
+23.0, 1, anelar, toque_rapido, 34.5
+24.0, 1, anelar, toque_rapido, 35.0
+25.0, 1, anelar, toque_rapido, 34.2
+26.0, 1, anelar, toque_rapido, 33.5
+
+# Mínimo
+28.0, 1, minimo, pressao_sustentada, 28.5
+29.0, 1, minimo, toque_rapido, 27.2
+30.0, 1, minimo, toque_rapido, 28.0
+31.0, 1, minimo, toque_rapido, 28.5
+32.0, 1, minimo, toque_rapido, 27.8
+33.0, 1, minimo, toque_rapido, 27.5
+
+# Ciclo 2 (melhora progressiva)
+40.0, 2, polegar, pressao_sustentada, 70.2
+41.0, 2, polegar, toque_rapido, 68.5
+42.0, 2, polegar, toque_rapido, 69.1
+43.0, 2, polegar, toque_rapido, 69.8
+44.0, 2, polegar, toque_rapido, 68.9
+45.0, 2, polegar, toque_rapido, 69.2
+
+47.0, 2, indicador, pressao_sustentada, 54.1
+48.0, 2, indicador, toque_rapido, 52.8
+49.0, 2, indicador, toque_rapido, 53.5
+50.0, 2, indicador, toque_rapido, 54.0
+51.0, 2, indicador, toque_rapido, 53.2
+52.0, 2, indicador, toque_rapido, 52.5
+
+54.0, 2, medio, pressao_sustentada, 50.5
+55.0, 2, medio, toque_rapido, 48.9
+56.0, 2, medio, toque_rapido, 49.8
+57.0, 2, medio, toque_rapido, 50.2
+58.0, 2, medio, toque_rapido, 49.5
+59.0, 2, medio, toque_rapido, 49.1
+
+# ... (Padrão se repete para ciclos 3 e 4 com incremento progressivo)
+
+# Estatísticas por Dedo (média de 4 ciclos):
+# Polegar: 69.8 ± 2.1 (mais forte)
+# Indicador: 53.5 ± 1.8
+# Médio: 49.2 ± 1.5
+# Anelar: 36.1 ± 1.2 (mais fraco, típico)
+# Mínimo: 28.9 ± 0.9 (mais fraco)
+
+# Análise:
+# - Progressão linear de +2.5% por ciclo
+# - Dedo anelar e mínimo com menor força (esperado)
+# - Consistência de toques rápidos: <5% variação
+# - Total de 120 leituras válidas (100% completude)

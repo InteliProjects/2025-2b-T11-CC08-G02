@@ -1,0 +1,47 @@
+// Código gerado a partir do agente da IDE
+
+// Atividade de mobilidade de dedos
+nome_atividade = "Exercício de Mobilidade de Dedos"
+paciente = "Maria Silva"
+repeticoes = 0
+
+iniciar_rotina(nome_atividade, 60)
+mostrar("Iniciando atividade de mobilidade de dedos...")
+
+para i de 1 ate 3 {
+    mostrar("Repetição " + i)
+    
+    // Passo 1: Agarre um pequeno objeto com a preensão tripé
+    mostrar("Realizar agarre: tripé")
+    forca_tripode = ler_sensor("pressao")
+    registrar_dado("grip_tripode", forca_tripode)
+    
+    // Passo 2: Mantenha a preensão por 10 segundos
+    mostrar("Mantenha a preensão por 10 segundos.")
+    para t de 1 ate 10 {
+        mostrar("Tempo: " + t + "s")
+        esperar(1)
+    }
+    
+    // Passo 3: Solte o objeto suavemente
+    mostrar("Solte o objeto suavemente.")
+    esperar(2)
+    
+    // Passo 4: Agarre uma bola de borracha com a preensão de polpa
+    mostrar("Realizar agarre: polpa")
+    forca_polpa = ler_sensor("pressao")
+    registrar_dado("grip_polpa", forca_polpa)
+    
+    // Passo 5: Mantenha a preensão por 10 segundos
+    mostrar("Mantenha a preensão por 10 segundos.")
+    para t de 1 ate 10 {
+        mostrar("Tempo: " + t + "s")
+        esperar(1)
+    }
+    
+    // Passo 6: Solte a bola lentamente
+    mostrar("Solte a bola lentamente.")
+    esperar(2)
+}
+
+gerar_relatorio(paciente)

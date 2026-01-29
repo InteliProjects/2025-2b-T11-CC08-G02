@@ -1,0 +1,269 @@
+--- AST do arquivo: .\testes\exemplo1_menor_tres.phy (2025-11-17T17:54:03.554136) ---
+Programa:
+  Declaracao: numero a
+    ChamadaFuncao: ler
+  Declaracao: numero b
+    ChamadaFuncao: ler
+  Declaracao: numero c
+    ChamadaFuncao: ler
+  Se:
+    Condição:
+      ExpressaoBinaria: e
+        ExpressaoBinaria: <
+          Identificador: a
+          Identificador: b
+        ExpressaoBinaria: <
+          Identificador: a
+          Identificador: c
+    Bloco Se:
+      Declaracao: dinâmico menor
+        Identificador: a
+    Bloco Senao:
+      Se:
+        Condição:
+          ExpressaoBinaria: <
+            Identificador: b
+            Identificador: c
+        Bloco Se:
+          Declaracao: dinâmico menor
+            Identificador: b
+        Bloco Senao:
+          Declaracao: dinâmico menor
+            Identificador: c
+================================================================================
+
+--- AST do arquivo: .\testes\exemplo2_pa.phy (2025-11-17T17:54:20.841113) ---
+Programa:
+  Declaracao: numero a1
+    ChamadaFuncao: ler
+  Declaracao: numero r
+    ChamadaFuncao: ler
+  Declaracao: numero n
+    ChamadaFuncao: ler
+  Declaracao: numero soma
+    Literal: 0 (numero)
+  Declaracao: numero termo_atual
+    Identificador: a1
+  Para: i
+    De:
+      Literal: 1 (numero)
+    Até:
+      Identificador: n
+    Bloco:
+      Declaracao: dinâmico soma
+        ExpressaoBinaria: +
+          Identificador: soma
+          Identificador: termo_atual
+      Declaracao: dinâmico termo_atual
+        ExpressaoBinaria: +
+          Identificador: termo_atual
+          Identificador: r
+  ChamadaFuncao: mostrar
+    Literal: A soma da PA é: (texto)
+  ChamadaFuncao: mostrar
+    Identificador: soma
+================================================================================
+
+--- AST do arquivo: .\testes\exemplo3_contem_digito.phy (2025-11-17T17:54:46.332561) ---
+Programa:
+  Declaracao: numero x
+    ChamadaFuncao: ler
+  Declaracao: numero y
+    ChamadaFuncao: ler
+  Se:
+    Condição:
+      ExpressaoBinaria: ou
+        ExpressaoBinaria: <
+          Identificador: y
+          Literal: 0 (numero)
+        ExpressaoBinaria: >
+          Identificador: y
+          Literal: 9 (numero)
+    Bloco Se:
+      ChamadaFuncao: mostrar
+        Literal: O dígito y deve estar entre 0 e 9 (texto)
+    Bloco Senao:
+      Declaracao: logico encontrado
+        Literal: falso (logico)
+      Enquanto:
+        Condição:
+          ExpressaoBinaria: >
+            Identificador: x
+            Literal: 0 (numero)
+        Bloco:
+          Declaracao: numero digito_atual
+            ExpressaoBinaria: -
+              Identificador: x
+              ExpressaoBinaria: *
+                ExpressaoBinaria: /
+                  Identificador: x
+                  Literal: 10 (numero)
+                Literal: 10 (numero)
+          Se:
+            Condição:
+              ExpressaoBinaria: ==
+                Identificador: digito_atual
+                Identificador: y
+            Bloco Se:
+              Declaracao: dinâmico encontrado
+                Literal: verdadeiro (logico)
+          Declaracao: dinâmico x
+            ExpressaoBinaria: /
+              Identificador: x
+              Literal: 10 (numero)
+      Se:
+        Condição:
+          ExpressaoBinaria: ==
+            Identificador: encontrado
+            Literal: verdadeiro (logico)
+        Bloco Se:
+          ChamadaFuncao: mostrar
+            Literal: O número CONTÉM o dígito (texto)
+        Bloco Senao:
+          ChamadaFuncao: mostrar
+            Literal: O número NÃO CONTÉM o dígito (texto)
+================================================================================
+
+--- AST do arquivo: .\demo.phy (2025-11-26T16:06:19.851822) ---
+Programa:
+  Declaracao: numero gols_time1
+    Literal: 0 (numero)
+  Declaracao: numero gols_time2
+    Literal: 0 (numero)
+  Declaracao: numero gol
+    ChamadaFuncao: ler
+  Enquanto:
+    Condição:
+      ExpressaoBinaria: >=
+        Identificador: gol
+        Literal: 0 (numero)
+    Bloco:
+      Se:
+        Condição:
+          ExpressaoBinaria: ==
+            Identificador: gol
+            Literal: 1 (numero)
+        Bloco Se:
+          Declaracao: dinâmico gols_time1
+            ExpressaoBinaria: +
+              Identificador: gols_time1
+              Literal: 1 (numero)
+      Se:
+        Condição:
+          ExpressaoBinaria: ==
+            ExpressaoUnaria: nao
+              Identificador: gol
+            Literal: 2 (numero)
+        Bloco Se:
+          Declaracao: dinâmico gols_time2
+            ExpressaoBinaria: +
+              Identificador: gols_time2
+              Literal: 1 (numero)
+      Declaracao: dinâmico gol
+        ChamadaFuncao: ler
+  ChamadaFuncao: mostrar
+    Literal: Gols do time 1: (texto)
+  ChamadaFuncao: mostrar
+    Identificador: gols_time1
+  ChamadaFuncao: mostrar
+    Literal: Gols do time 2: (texto)
+  ChamadaFuncao: mostrar
+    Identificador: gols_time2
+================================================================================
+
+--- AST do arquivo: .\demo.phy (2025-11-26T16:08:25.332395) ---
+Programa:
+  Declaracao: numero gols_time1
+    Literal: 0 (numero)
+  Declaracao: numero gols_time2
+    Literal: 0 (numero)
+  Declaracao: numero gol
+    ChamadaFuncao: ler
+  Enquanto:
+    Condição:
+      ExpressaoBinaria: ==
+        ExpressaoUnaria: nao
+          Identificador: gol
+        Literal: 5 (numero)
+    Bloco:
+      Se:
+        Condição:
+          ExpressaoBinaria: ==
+            Identificador: gol
+            Literal: 1 (numero)
+        Bloco Se:
+          Declaracao: dinâmico gols_time1
+            ExpressaoBinaria: +
+              Identificador: gols_time1
+              Literal: 1 (numero)
+      Se:
+        Condição:
+          ExpressaoBinaria: ==
+            ExpressaoUnaria: nao
+              Identificador: gol
+            Literal: 2 (numero)
+        Bloco Se:
+          Declaracao: dinâmico gols_time2
+            ExpressaoBinaria: +
+              Identificador: gols_time2
+              Literal: 1 (numero)
+      Declaracao: dinâmico gol
+        ChamadaFuncao: ler
+  ChamadaFuncao: mostrar
+    Literal: Gols do time 1: (texto)
+  ChamadaFuncao: mostrar
+    Identificador: gols_time1
+  ChamadaFuncao: mostrar
+    Literal: Gols do time 2: (texto)
+  ChamadaFuncao: mostrar
+    Identificador: gols_time2
+================================================================================
+
+--- AST do arquivo: .\demo.phy (2025-11-26T16:08:36.866878) ---
+Programa:
+  Declaracao: numero gols_time1
+    Literal: 0 (numero)
+  Declaracao: numero gols_time2
+    Literal: 0 (numero)
+  Declaracao: numero gol
+    ChamadaFuncao: ler
+  Enquanto:
+    Condição:
+      ExpressaoBinaria: ==
+        ExpressaoUnaria: nao
+          Identificador: gol
+        Literal: 0 (numero)
+    Bloco:
+      Se:
+        Condição:
+          ExpressaoBinaria: ==
+            Identificador: gol
+            Literal: 1 (numero)
+        Bloco Se:
+          Declaracao: dinâmico gols_time1
+            ExpressaoBinaria: +
+              Identificador: gols_time1
+              Literal: 1 (numero)
+      Se:
+        Condição:
+          ExpressaoBinaria: ==
+            ExpressaoUnaria: nao
+              Identificador: gol
+            Literal: 2 (numero)
+        Bloco Se:
+          Declaracao: dinâmico gols_time2
+            ExpressaoBinaria: +
+              Identificador: gols_time2
+              Literal: 1 (numero)
+      Declaracao: dinâmico gol
+        ChamadaFuncao: ler
+  ChamadaFuncao: mostrar
+    Literal: Gols do time 1: (texto)
+  ChamadaFuncao: mostrar
+    Identificador: gols_time1
+  ChamadaFuncao: mostrar
+    Literal: Gols do time 2: (texto)
+  ChamadaFuncao: mostrar
+    Identificador: gols_time2
+================================================================================
+

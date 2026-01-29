@@ -1,0 +1,23 @@
+// Erro: Condição do 'se' não é lógica
+
+nome_atividade = "Exercício de Preensão"
+paciente = "Mateus"
+repeticoes = 3
+
+iniciar_rotina(nome_atividade, 60)
+
+para i de 1 ate repeticoes {
+    mostrar("Repetição " + i)
+    
+    forca = ler_sensor("pressao")
+    registrar_dado("forca", forca)
+    
+    // ERRO: Condição deve ser lógica, não numérica
+    se forca {
+        mostrar("Força detectada")
+    }
+    
+    esperar(2)
+}
+
+gerar_relatorio(paciente)

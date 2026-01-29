@@ -1,0 +1,110 @@
+// Programa Completo: Terapia com Copo Inteligente
+// Dispositivo: Copo com sensor de pressão e inclinação
+// Objetivo: Treinar coordenação motora fina e preensão cilíndrica
+// aplicacoes/exemplo2_copo_inteligente.phy
+// Configuração da sessão
+texto atividade = "Exercício de Coordenação com Copo"
+texto paciente_nome = "Carlos Eduardo Lima"
+numero tempo_sessao = 90
+numero tentativas = 3
+
+// Inicialização
+iniciar_rotina(atividade, tempo_sessao)
+mostrar("=== TERAPIA COM COPO INTELIGENTE ===")
+mostrar("Paciente: " + paciente_nome)
+
+// Variáveis de monitoramento
+numero tentativa_atual = 0
+lista pressoes_copo = []
+logico sessao_ativa = verdadeiro
+
+// Loop de exercícios
+enquanto tentativa_atual < tentativas {
+    tentativa_atual = tentativa_atual + 1
+    mostrar("")
+    mostrar("=== TENTATIVA " + tentativa_atual + " ===")
+    
+    // Fase 1: Pegar o copo
+    mostrar(">> FASE 1: Segure o copo")
+    mostrar("Use preensão cilíndrica (todos os dedos ao redor)")
+    esperar(2)
+    
+    numero pressao_inicial = ler_sensor("pressao")
+    adicionar(pressoes_copo, pressao_inicial)
+    registrar_dado("pegada_copo", pressao_inicial)
+    mostrar("Pressão inicial: " + pressao_inicial)
+    
+    // Verificar se pegou corretamente
+    se pressao_inicial > 30 {
+        mostrar("✓ Pegada correta! Pressão adequada.")
+    } senao {
+        mostrar("⚠ Atenção: Aumente a pressão da pegada")
+    }
+    
+    esperar(2)
+    
+    // Fase 2: Levantar o copo
+    mostrar(">> FASE 2: Levante o copo lentamente")
+    mostrar("Mantenha a pressão constante")
+    
+    para segundo de 1 ate 5 {
+        numero pressao_atual = ler_sensor("pressao")
+        mostrar("Segundo " + segundo + " - Pressão: " + pressao_atual)
+        
+        // Monitoramento de segurança
+        se pressao_atual < 20 {
+            mostrar("⚠ ALERTA: Pressão muito baixa! Segure melhor.")
+        }
+        
+        esperar(1)
+    }
+    
+    // Fase 3: Manter elevado
+    mostrar(">> FASE 3: Mantenha o copo elevado")
+    numero tempo_manutencao = 8
+    
+    para t de 1 ate tempo_manutencao {
+        numero leitura = ler_sensor("pressao")
+        mostrar("Mantendo... " + t + "s / " + tempo_manutencao + "s")
+        mostrar("Pressão: " + leitura)
+        
+        adicionar(pressoes_copo, leitura)
+        esperar(1)
+    }
+    
+    // Fase 4: Baixar o copo
+    mostrar(">> FASE 4: Baixe o copo suavemente")
+    esperar(3)
+    
+    numero pressao_final = ler_sensor("pressao")
+    registrar_dado("pressao_final", pressao_final)
+    mostrar("Pressão ao baixar: " + pressao_final)
+    
+    // Fase 5: Soltar o copo
+    mostrar(">> FASE 5: Solte o copo")
+    esperar(2)
+    mostrar("✓ Tentativa " + tentativa_atual + " concluída!")
+    
+    // Intervalo entre tentativas
+    se tentativa_atual < tentativas {
+        mostrar("")
+        mostrar("Descanse por 10 segundos...")
+        para pausa de 1 ate 10 {
+            mostrar("Descanso: " + pausa + "s")
+            esperar(1)
+        }
+    }
+}
+
+// Estatísticas finais
+mostrar("")
+mostrar("=== SESSÃO FINALIZADA ===")
+mostrar("Tentativas completadas: " + tentativa_atual)
+
+numero total_medicoes = tamanho(pressoes_copo)
+mostrar("Total de medições: " + total_medicoes)
+
+// Gerar relatório
+gerar_relatorio(paciente_nome)
+mostrar("Relatório gerado com sucesso!")
+mostrar("Excelente trabalho, " + paciente_nome + "!")

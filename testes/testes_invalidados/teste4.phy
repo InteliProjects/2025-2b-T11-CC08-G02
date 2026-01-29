@@ -1,0 +1,16 @@
+// Erro: Tipo incompatível em declaração explícita
+
+texto nome_atividade = "Exercício de Preensão"
+numero repeticoes = "três"  // ERRO: esperado numero, recebeu texto
+texto paciente = 123  // ERRO: esperado texto, recebeu numero
+
+iniciar_rotina(nome_atividade, 60)
+
+para i de 1 ate repeticoes {
+    mostrar("Repetição " + i)
+    forca = ler_sensor("pressao")
+    registrar_dado("forca", forca)
+    esperar(2)
+}
+
+gerar_relatorio(paciente)

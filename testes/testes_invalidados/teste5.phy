@@ -1,0 +1,22 @@
+// Erro: Divisão por zero detectada
+
+nome_atividade = "Exercício de Preensão"
+paciente = "Maria Silva"
+repeticoes = 3
+
+iniciar_rotina(nome_atividade, 60)
+
+para i de 1 ate repeticoes {
+    mostrar("Repetição " + i)
+    
+    forca = ler_sensor("pressao")
+    registrar_dado("forca", forca)
+    
+    // ERRO: Divisão por zero literal
+    media = (forca + 10) / 0
+    mostrar("Média: " + media)
+    
+    esperar(2)
+}
+
+gerar_relatorio(paciente)

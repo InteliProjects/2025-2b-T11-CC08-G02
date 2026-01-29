@@ -1,0 +1,21 @@
+// Erro: Variável acessada fora do escopo
+
+nome_atividade = "Exercício de Mobilidade"
+paciente = "João"
+
+iniciar_rotina(nome_atividade, 60)
+
+para i de 1 ate 3 {
+    mostrar("Repetição " + i)
+    
+    // Variável local ao bloco 'para'
+    forca_tripode = ler_sensor("pressao")
+    registrar_dado("grip_tripode", forca_tripode)
+    
+    esperar(2)
+}
+
+// ERRO: forca_tripode foi declarada dentro do bloco 'para'
+mostrar("Força final: " + forca_tripode)
+
+gerar_relatorio(paciente)

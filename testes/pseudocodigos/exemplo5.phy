@@ -1,0 +1,15 @@
+// Erro: String não terminada.
+
+numero contador = 0
+numero max_repeticoes = 5
+
+// A string abaixo não foi fechada com "
+mostrar("Iniciando exercício de 5 repetições.
+)
+
+enquanto (contador < max_repeticoes) {
+    contador = contador + 1
+    mostrar(contador)
+}
+
+mostrar("Exercício finalizado.")

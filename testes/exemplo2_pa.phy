@@ -1,0 +1,16 @@
+// Programa 2: Soma de Progressão Aritmética
+
+numero a1 = ler()
+numero r = ler()
+numero n = ler()
+
+numero soma = 0
+numero termo_atual = a1
+
+para i de 1 ate n {
+    soma = soma + termo_atual
+    termo_atual = termo_atual + r
+}
+
+mostrar("A soma da PA é:")
+mostrar(soma)

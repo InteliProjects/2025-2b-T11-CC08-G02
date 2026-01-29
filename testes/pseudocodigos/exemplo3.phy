@@ -1,0 +1,12 @@
+// Exibe os passos de um protocolo de exame.
+
+texto protocolo = "Protocolo de Avaliação Motora"
+mostrar(protocolo)
+
+// O laço 'para' itera de 1 até 3
+para passo de 1 ate 3 {
+    mostrar("Executando passo:")
+    mostrar(passo)
+}
+
+mostrar("Protocolo concluído.")

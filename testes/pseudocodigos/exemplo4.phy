@@ -1,0 +1,12 @@
+// Erro: Uso do caractere '&' que não é reconhecido.
+
+numero pontuacao_corte = 75.5
+numero pontuacao_paciente = 82
+
+// O lexer não reconhece '&&' ou '&'. O correto seria 'e'.
+// Isso causará uma LexicalException.
+se (pontuacao_paciente >= pontuacao_corte && pontuacao_paciente <= 100) {
+    mostrar("Paciente atingiu a pontuação esperada.")
+} senao {
+    mostrar("Recomendar exercícios adicionais.")
+}
